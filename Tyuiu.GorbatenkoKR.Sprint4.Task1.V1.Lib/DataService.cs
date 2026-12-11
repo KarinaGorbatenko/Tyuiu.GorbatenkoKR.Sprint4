@@ -1,5 +1,4 @@
-﻿using tyuiu.cources.programming.interfaces.Sprint1;
-using tyuiu.cources.programming.interfaces.Sprint4;
+﻿using tyuiu.cources.programming.interfaces.Sprint4;
 namespace Tyuiu.GorbatenkoKR.Sprint4.Task1.V1.Lib
 {
     public class DataService : ISprint4Task1V1
